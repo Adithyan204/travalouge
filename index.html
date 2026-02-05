@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Travel Explorer</title>
+
+<style>
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+
+    background:
+        radial-gradient(circle at 20% 20%, #1b2a3a 0%, transparent 40%),
+        radial-gradient(circle at 80% 30%, #0f3c5f 0%, transparent 45%),
+        linear-gradient(
+            180deg,
+            #020814 0%,
+            #041427 35%,
+            #061b33 55%,
+            #020814 100%
+        );
+
+    background-size: 200% 200%;
+    animation: primeShift 18s ease-in-out infinite;
+
+    color: #eaf0ff;
+    line-height: 1.7;
+}
+
+header {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: rgba(255,255,255,0.25);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 4px 30px #090909;
+    padding: 10px 0;
+    text-align: center;
+    border-bottom: 1px solid rgba(255,255,255,0.3);
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+nav a {
+    font-size: 18px;
+    text-decoration: none;
+    background-color: rgba(255,255,255,0.25);
+    border-radius: 20px;
+    padding: 10px 20px;
+    color: #e1ebff;
+    border: 1px solid rgba(255,255,255,0.3);
+}
+
+nav a:hover {
+    background-color: rgba(255,255,255,0.4);
+}
+
+fieldset {
+    border: 1px solid rgba(255,255,255,0.3);
+    margin: 20px;
+    padding: 20px;
+    background-color: rgba(255,255,255,0.18);
+    backdrop-filter: blur(14px);
+    border-radius: 15px;
+    transition: transform 0.3s ease;
+}
+
+fieldset:hover {
+    transform: translateY(-4px);
+}
+
+.badge {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 14px;
+    background: rgba(33,147,234,0.85);
+    margin-bottom: 10px;
+}
+
+.quote {
+    text-align: center;
+    font-style: italic;
+    font-size: 20px;
+    margin: 40px 20px;
+    opacity: 0.9;
+}
+
+button {
+    font-size: 20px;
+    border-radius: 25px;
+    padding: 10px 25px;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Welcome to Travel Explorer</h1>
+    <nav>
+        <a href="#destinations">Destinations</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact Us</a>
+    </nav>
+</header>
+
+<br><br><br><br><br>
+
+<div id="destinations">
+<table>
+
+<!-- GOA -->
+<tr>
+<td>
+<fieldset>
+<legend><h3>Goa, India</h3></legend>
+<img src="https://xplro.com/wp-content/uploads/2023/12/Goa-travel-guide.webp" width="650" height="550">
+</fieldset>
+</td>
+
+<td>
+<fieldset width="650" height="550">
+<h2><em>Sun, Sand & Culture</em></h2>
+
+<p>
+Goa is India’s most vibrant coastal destination, blending laid-back beach life
+with rich Portuguese heritage.
+</p>
+
+<p>
+Relax by golden beaches, explore colonial architecture, enjoy buzzing nightlife,
+and experience authentic coastal cuisine.
+</p>
+
+<ul>
+<li>Golden beaches and water sports</li>
+<li>Historic forts and churches</li>
+<li>Night markets and cafés</li>
+<li>Local Goan cuisine</li>
+</ul>
+
+<p><strong>Best Time:</strong> Nov – Feb</p>
+<p><strong>Ideal For:</strong> Beach lovers, couples, solo travelers</p>
+
+<a href="https://www.booking.com/region/in/goa.en.html" target="_blank">
+<button>Explore Goa</button>
+</a>
+</fieldset>
+</td>
+</tr>
+
+<!-- MALDIVES -->
+<tr>
+<td>
+<fieldset>
+<legend><h3>Maldives</h3></legend>
+<img src="https://cms.brightsun.co.uk/uploads/10-12-2020-07-56Visit-in-Maldives-Best-Travel-Agency-Brightsun-Travel-India.jpg" width="650" height="550">
+</fieldset>
+</td>
+
+<td>
+<fieldset width="650" height="550">
+<h2><em>Ocean Meets Serenity</em></h2>
+
+<p>
+The Maldives is a dream luxury destination known for crystal-clear lagoons,
+overwater villas, and unmatched privacy.
+</p>
+
+<p>
+Perfect for honeymooners and relaxation seekers, it offers world-class resorts
+and breathtaking marine life.
+</p>
+
+<ul>
+<li>Overwater villas</li>
+<li>Snorkeling and diving</li>
+<li>Private island resorts</li>
+<li>Spa and fine dining</li>
+</ul>
+
+<p><strong>Best Time:</strong> Nov – Apr</p>
+<p><strong>Ideal For:</strong> Honeymoons, luxury travelers</p>
+
+<a href="https://visitmaldives.com/en" target="_blank">
+<button>Explore Maldives</button>
+</a>
+</fieldset>
+</td>
+</tr>
+
+<!-- BALI -->
+<tr>
+<td>
+<fieldset>
+<legend><h3>Bali, Indonesia</h3></legend>
+<img src="https://cdn.audleytravel.com/2478/1770/79/16027396-pura-ulun-danu-bratan-bali.jpg" width="650" height="550">
+</fieldset>
+</td>
+
+<td>
+<fieldset width="650" height="550">
+<h2><em>Island of Gods</em></h2>
+
+<p>
+Bali is a tropical paradise combining spirituality, culture, and stunning
+natural beauty.
+</p>
+
+<p>
+From serene temples and rice terraces to surf beaches and wellness retreats,
+Bali offers a deeply enriching experience.
+</p>
+
+<ul>
+<li>Ancient temples</li>
+<li>Rice terraces</li>
+<li>Surf beaches</li>
+<li>Yoga and wellness retreats</li>
+</ul>
+
+<p><strong>Best Time:</strong> Apr – Oct</p>
+<p><strong>Ideal For:</strong> Culture lovers, wellness seekers</p>
+
+<a href="https://www.booking.com/region/id/bali.en.html" target="_blank">
+<button>Explore Bali</button>
+</a>
+</fieldset>
+</td>
+</tr>
+
+<!-- SANTORINI -->
+<tr>
+<td>
+<fieldset>
+<legend><h3>Santorini, Greece</h3></legend>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWgpUSgQn5HAcTUOnrBK0b97x5ZUsvMA_ggw&s" width="650" height="550">
+</fieldset>
+</td>
+
+<td>
+<fieldset width="650" height="550">
+<h2><em>Iconic Sunsets</em></h2>
+
+<p>
+Santorini is one of the world’s most romantic destinations, famous for white
+villages and cliffside sunsets.
+</p>
+
+<p>
+Enjoy luxury stays, scenic views over the Aegean Sea, and unforgettable evenings.
+</p>
+
+<ul>
+<li>Sunset viewpoints</li>
+<li>Luxury cliff hotels</li>
+<li>Island cruises</li>
+<li>Greek cuisine</li>
+</ul>
+
+<p><strong>Best Time:</strong> May – Sep</p>
+<p><strong>Ideal For:</strong> Couples, honeymooners</p>
+
+<a href="https://www.booking.com/region/gr/santorini.en.html" target="_blank">
+<button>Explore Santorini</button>
+</a>
+</fieldset>
+</td>
+</tr>
+
+</table>
+</div>
+
+<div class="quote">
+“Travel is the only thing you buy that makes you richer.”
+</div>
+
+<div class="quote">
+“The world is a book, and those who do not travel read only one page.”
+</div>
+
+<div id="about">
+<fieldset>
+<h2><center>About Us</center></h2>
+<p>
+Travel Explorer helps you discover extraordinary destinations across the globe, curating journeys that balance beauty, comfort, and adventure.
+We focus on showcasing places that inspire exploration—whether it’s serene beaches, vibrant cultures, or breathtaking landscapes. Our goal is to make travel planning simple and enjoyable by providing clear insights, trusted recommendations, and experiences tailored to different travel styles. From relaxing getaways to immersive cultural escapes, Travel Explorer is your guide to meaningful and memorable journeys.
+</p>
+</fieldset>
+</div>
+
+<div id="contact">
+<fieldset>
+<h2>Contact Us</h2>
+<p><strong>Email:</strong> support@travelexplorer.com</p>
+<p><strong>Office:</strong> Bangalore, India</p>
+</fieldset>
+</div>
+
+</body>
+</html>
